@@ -1,0 +1,10 @@
+﻿scheme,role,n,communities,date_min,date_max
+time,train,164001,5573,2014-11-10,2023-12-31
+time,validation,41995,4442,2024-01-01,2024-12-31
+time,test,43906,4742,2025-01-01,2026-02-14
+community,train,178471,4599,2014-11-10,2026-02-14
+community,validation,38814,985,2014-11-13,2026-02-14
+community,test,32617,986,2015-01-23,2026-02-14
+random_reference,train,174931,6204,2015-01-01,2026-02-14
+random_reference,validation,37485,4424,2014-11-13,2026-02-14
+random_reference,test,37486,4422,2014-11-10,2026-02-14

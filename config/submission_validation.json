@@ -1,0 +1,13 @@
+{
+  "check": "Original and organized baseline predictions on identical database rows",
+  "source_database": "D:\\毕业论文5.5\\final_project\\正式版本v1\\outputs\\experiment_20261014_v3\\experiment.db",
+  "training_rows": 1200,
+  "evaluation_rows": 300,
+  "purpose": "Small deterministic regression check; not a new performance estimate",
+  "maximum_absolute_log_prediction_difference": {
+    "OLS": 0.0,
+    "Ridge": 0.0,
+    "XGBoost": 0.0,
+    "LightGBM": 0.0
+  }
+}

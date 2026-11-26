@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Suzhou Housing Dashboard Help</title>
+<style>body{max-width:52rem;margin:3rem auto;padding:0 1.5rem;font:18px/1.7 Georgia,serif;color:#243746}h1,h2{line-height:1.25}a{color:#174e75}</style>
+<h1>Suzhou Housing Dashboard</h1>
+<p>Prices are in CNY 10,000. The default time holdout has 43,906 transactions.
+The complete cleaned database has 249,902 observations.</p>
+<h2>Analyze saved predictions</h2>
+<p>Select a scheme, model, month range, district, and use. Apply filters to update
+errors, maps, and records. The month slider changes the displayed month.
+Map points are sampled. The grid layer counts matching valid coordinates.</p>
+<h2>Inspect errors</h2>
+<p>Residuals equal predicted minus observed prices. Restricted plot ranges
+hide extreme points visually while preserving the evaluation cohort.
+Select the full range to inspect them.</p>
+<h2>Estimate a property</h2>
+<p>The form accepts property attributes and location and uses the saved citywide
+LightGBM baseline. Reliable building age is unavailable. Price-band training
+uses realized price and is a conditional experiment.</p>
+<p><a href="/presentation">Presentation</a> · <a href="/research">Research</a> ·
+<a href="/estimate">Property estimator</a></p>
+</html>

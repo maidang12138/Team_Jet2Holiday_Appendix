@@ -1,0 +1,17 @@
+{
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "F:\\python3.14\\python.exe",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0",
+    "statsmodels": "0.14.6",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.6.0",
+    "shap": "0.51.0",
+    "matplotlib": "3.10.9",
+    "joblib": "1.5.3"
+  },
+  "platform": "Windows-11-10.0.26200-SP0"
+}
